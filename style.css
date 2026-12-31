@@ -1,0 +1,22 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+    padding: 30px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: purple;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+}
